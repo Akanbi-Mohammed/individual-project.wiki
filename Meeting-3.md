@@ -1,5 +1,7 @@
 ## 07/10/2024 15:00 pm Meeting with Dr Sofiat Olaosebikan
 
 **Progress in the week leading up to the meeting:** I did research on existing tools such as Pocket Guide, You Need A Budget (YNAB), EveryDollar and Mint analysing their advantages and disadvantages gather some more requirements
+
 **Issues discussed during the meeting:** I updated Dr. Sofiat on the progress I had made, particularly the research conducted on existing tools. She appreciated the work so far but advised me to start creating concrete requirements based on the data gathered from the research and survey. She also recommended doing further research on software development principles that will aid the project. Additionally, Dr. Sofiat suggested implementing these principles to develop user stories using the MoSCoW method for both functional and non-functional requirements. She advised me to begin thinking about the technologies and programming languages I plan to use and to create a wireframe for the project using Figma.
+
 **Objectives agreed for the coming week:** I will start by defining functional and non-functional requirements using the MoSCoW method, based on the research and survey data. I will also conduct further research on software development principles to guide the project and use them to develop user stories. Additionally, I will begin selecting the technologies and programming languages for the project and create an initial wireframe using Figma to outline the user interface.
