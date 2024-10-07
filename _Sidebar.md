@@ -3,4 +3,5 @@
 
 ## Meetings
 [Meeting 1](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-1)
+
 [Meeting 2](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-2)
