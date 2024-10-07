@@ -1,4 +1,5 @@
 ## General
+* [Home](https://github.com/Akanbi-Mohammed/individual-project/wiki)
 
 
 ## Meetings
