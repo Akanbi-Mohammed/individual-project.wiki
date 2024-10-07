@@ -34,9 +34,9 @@ You Need A Budget (YNAB) is a personal finance app that focuses on helping users
 * Some users may find it challenging to understand how the budgeting tool works.
 * More advanced features, such as detailed reports and financial literacy resources, are only available in the paid version.
 
-### ** EveryDollar**
+### **EveryDollar**
 EveryDollar is a budgeting app which focuses on a zero-based budgeting method, where users assign every dollar they earn to a specific category, ensuring intentional spending.
-### ** Advantages of EveryDollar**
+### **Advantages of EveryDollar**
 * Zero-based budgeting approach: Helps users give every dollar a job, promoting intentional spending and better money management.
 * Simple and user-friendly interface: Easy to use, even for beginners.
 * Customizable budget categories: Users can create tailored categories that fit their specific financial situation.
@@ -52,14 +52,14 @@ EveryDollar is a budgeting app which focuses on a zero-based budgeting method, w
 
 ###  **Mint**
 Mint is a popular personal finance tool that helps users track expenses, set budgets, monitor credit scores, and manage various financial accounts in one place. It’s known for its automation and ease of use.
-### ** Advantages of Mint**
+### **Advantages of Mint**
 * Completely free: Mint offers full functionality at no cost to the user.
 * Automatic transaction categorization: It links to bank accounts, credit cards, and loans to automatically track and categorize transactions.
 * Credit score monitoring: Users can track their credit scores directly in the app for free.
 * Comprehensive financial picture: Mint gives users a full overview of their finances, including budgeting, bills, spending, investments, and more.
 * Custom alerts and bill reminders: It sends reminders for upcoming bills and alerts users to unusual spending.
 * Savings goals: Users can set specific savings goals and track progress.
-### ** Disadvantages of Mint**
+### **Disadvantages of Mint**
 * Ads: Since Mint is free, it shows ads, which can be distracting.
 * Limited customization in budget categories and financial tracking compared to premium apps.
 * Occasional syncing issues: Users sometimes experience delays or errors when syncing with financial accounts.
