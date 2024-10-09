@@ -2,7 +2,7 @@
 * [Home](https://github.com/Akanbi-Mohammed/individual-project/wiki)
 
 ## Research
-* [Pre-existing tools](https://github.com/Akanbi-Mohammed/individual-project/wiki/Dissertation-notes)
+* [Pre-existing tools](https://github.com/Akanbi-Mohammed/individual-project/wiki/Pre-exising-tools)
 
 ## Meetings
 * [Meeting 1](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-1)
