@@ -1,7 +1,7 @@
 ## General
 * [Home](https://github.com/Akanbi-Mohammed/individual-project/wiki)
 
-## Research
+## Research/Requirements Analysis
 * [Pre-Existing Tools](https://github.com/Akanbi-Mohammed/individual-project/wiki/Pre%E2%80%90existing-tools)
 * [User Survey](https://github.com/Akanbi-Mohammed/individual-project/blob/main/Dissertation/Budget%20Planner.pdf)
 * [User Stories](https://github.com/Akanbi-Mohammed/individual-project/wiki/User-Stories)
