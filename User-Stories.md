@@ -22,3 +22,11 @@ Emily is a 40-year-old stay-at-home parent who manages her family’s finances. 
 * As Emily, I would like the website to automatically track recurring expenses, so that I can reduce manual input and make the budgeting process more efficient.
 * As Emily, I would like the app to have multi-user access, so that I can share budget tracking responsibilities with my spouse and keep our financial plans aligned.
 * As Emily, I want to be able to create specific financial goals, such as saving for an emergency fund or a new car, so that I can stay focused and monitor our progress toward achieving those goals.
+
+### **David (The Small Business Owner)**
+David is a 35-year-old entrepreneur who runs a small business. While his business finances are separate, he likes to keep a close eye on his personal finances. For David, budgeting is about maintaining financial control in both his personal life and business ventures. He needs a budgeting tool that offers customization and flexibility, as his income fluctuates month to month. David also wants an advanced feature set, such as what-if scenarios, so he can plan for different financial outcomes depending on how his business performs.
+
+* As David, I would like to create what-if budget scenarios so that I can prepare for months where my income might be lower or where unexpected expenses arise.
+* As David, I want to be able to export my financial data so that I can analyze it further in Excel or share it with my accountant.
+* As David, I would like the app to auto-categorize my expenses based on the type of transaction, so that I can save time and focus on running my business.
+* As David, I would like a clean user interface with advanced charting tools, so that I can visualize trends in my personal spending and adjust accordingly.
