@@ -21,4 +21,4 @@ Emily is a 40-year-old stay-at-home parent who manages her family’s finances. 
 * As Emily, I want to be able to track progress toward savings goals, like a vacation fund, so that I can ensure we meet our family goals and avoid overspending.
 * As Emily, I would like the website to automatically track recurring expenses, so that I can reduce manual input and make the budgeting process more efficient.
 * As Emily, I would like the app to have multi-user access, so that I can share budget tracking responsibilities with my spouse and keep our financial plans aligned.
-* As Emily, I want to create specific financial goals, such as saving for an emergency fund or a new car, so that I can stay focused and monitor our progress toward achieving those goals.
+* As Emily, I want to be able to create specific financial goals, such as saving for an emergency fund or a new car, so that I can stay focused and monitor our progress toward achieving those goals.
