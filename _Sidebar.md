@@ -4,6 +4,7 @@
 ## Research
 * [Pre-existing tools](https://github.com/Akanbi-Mohammed/individual-project/wiki/Pre%E2%80%90existing-tools)
 * [User Survey](https://github.com/Akanbi-Mohammed/individual-project/blob/main/Dissertation/Budget%20Planner.pdf)
+* [User Stories](https://github.com/Akanbi-Mohammed/individual-project/wiki/User-Stories)
 
 ## Meetings
 * [Meeting 1](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-1)
