@@ -1,4 +1,4 @@
-Sarah (The Organized Professional)
+**## Sarah (The Organized Professional)**
 Sarah is a 30-year-old marketing manager who is highly organized and tech-savvy. She uses various apps to manage her personal and professional life, and financial planning is no exception. Sarah is always looking for tools that provide her with a clean, intuitive interface to track her expenses and savings with ease. She’s particularly interested in analytics and projections that help her make informed decisions about future spending. Sarah values security, as she handles sensitive information on a daily basis, and she wants to ensure her financial data is protected.
 
 * As Sarah, I want to securely log in, so that I can protect my personal financial data from unauthorized access.
