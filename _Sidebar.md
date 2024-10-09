@@ -6,6 +6,7 @@
 * [User Survey](https://github.com/Akanbi-Mohammed/individual-project/blob/main/Dissertation/Budget%20Planner.pdf)
 * [User Stories](https://github.com/Akanbi-Mohammed/individual-project/wiki/User-Stories)
 * [Technologies Used](https://github.com/Akanbi-Mohammed/individual-project/wiki/Technologies-Used)
+* [Functional/Non-functional Requirements](https://github.com/Akanbi-Mohammed/individual-project/wiki/Functional-and-Non%E2%80%90functional-Requirements)
 
 ## Meetings
 * [Meeting 1](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-1)
