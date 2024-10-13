@@ -11,6 +11,7 @@
 * [Functional/Non-functional Requirements](https://github.com/Akanbi-Mohammed/individual-project/wiki/Functional-and-Non%E2%80%90functional-Requirements)
 
 ## Development
+* [Development Plan](https://github.com/Akanbi-Mohammed/individual-project/wiki/Development-Plan)
 
 ## Meetings
 * [Meeting 1](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-1)
