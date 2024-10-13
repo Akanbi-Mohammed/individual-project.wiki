@@ -9,7 +9,7 @@
 * [Technologies Used](https://github.com/Akanbi-Mohammed/individual-project/wiki/Technologies-Used)
 * [Functional/Non-functional Requirements](https://github.com/Akanbi-Mohammed/individual-project/wiki/Functional-and-Non%E2%80%90functional-Requirements)
 
-## Development Plan
+## Development
 
 ## Meetings
 * [Meeting 1](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-1)
