@@ -30,7 +30,7 @@
 
 ### **Version Control & Collaboration**
 
-* Git with GitHub was selected for version control and collaboration, allowing easy management of code across multiple developers and tracking of progress.
+* GitHub was selected for version control and collaboration, allowing for easy code management and progress tracking.
 
 ### **Additional Tools**
 
