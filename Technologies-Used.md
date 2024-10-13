@@ -36,3 +36,8 @@
 
 * Redis will be used for caching frequently requested data, such as financial summaries and reports, optimizing performance.
 * Stripe is a possible integration for secure and scalable payment processing if premium features are implemented later on.
+
+### **IDE**
+
+* IntelliJ IDEA is ideal for this project because it offers seamless integration with Spring Boot for back-end development and excellent support for React.js on the front-end. It also provides built-in tools for managing databases like PostgreSQL and version control with Git, making the development process more efficient. 
+
