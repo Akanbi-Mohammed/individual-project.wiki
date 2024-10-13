@@ -1,6 +1,7 @@
 ## General
 * [Home](https://github.com/Akanbi-Mohammed/individual-project/wiki)
 * [Overview](https://github.com/Akanbi-Mohammed/individual-project/wiki/Brief-Overview)
+* [Timelog](https://github.com/Akanbi-Mohammed/individual-project/wiki/Timelog)
 
 ## Research/Requirements Analysis
 * [Pre-Existing Tools](https://github.com/Akanbi-Mohammed/individual-project/wiki/Pre%E2%80%90existing-tools)
