@@ -1,1 +1,6 @@
-b
+## 14/10/2024 15:00 pm Meeting with Dr Sofiat Olaosebikan
+
+**Progress in the week leading up to the meeting:** This week, I focused on defining the project's functional and non-functional requirements using the MoSCoW method, which was informed by my research and survey data. I also explored software development principles, which helped guide the development of user stories. Additionally, I began selecting the technologies and programming languages for the project, ensuring they aligned with the project’s goals. I also set up the git hub repository to store the source code, documentation and background research.
+
+**Issues discussed during the meeting:** I updated Dr. Sofiat on my progress from the previous week and mentioned that I hadn't yet created a wireframe. She appreciated the work I had done but advised that I focus on completing the wireframe and creating a software architecture diagram. She suggested I start thinking about the rationale behind the technologies and languages chosen, especially regarding deployment, and to begin drafting sections of my dissertation.
+**Objectives agreed for the coming week:** For the coming week, I will focus on completing the wireframe for the project and creating a detailed software architecture diagram. I'll also work on articulating the reasons behind my choice of technologies and programming languages, especially in terms of deployment strategies. Additionally, I will begin drafting the introduction section of the dissertation.
