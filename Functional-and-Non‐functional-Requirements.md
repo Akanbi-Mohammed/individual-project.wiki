@@ -3,28 +3,27 @@
 **Must-Have (Critical)**
 
 * Secure login system with encryption to protect user financial data.
-* Manual and automated expense tracking, allowing users to input spending data manually or link bank accounts for automatic categorization.
+* Manual expense tracking, allowing users to input spending data manually.
 * Customizable budget categories for personalized financial tracking (e.g., groceries, utilities, entertainment).
-* Notifications and alerts for nearing budget limits or upcoming bills.
 * Goal-setting functionality to enable users to track progress toward specific financial targets.
-* Spending visualizations, such as charts or graphs, for easy-to-understand budget analysis.
+* Spending visualisations, such as charts or graphs, for easy-to-understand budget analysis
+* Spending visualisations within a specified time frame and category for more detailed insights
+
 
 **Should-Have (Important)**
-
+* Notifications and alerts for nearing budget limits or upcoming bills.
 * What-if scenario planning to help users simulate financial changes based on varying incomes or unexpected expenses.
 * Export functionality for users to export financial data for external analysis (e.g., in Excel).
-* Automated tracking of recurring expenses (e.g., subscriptions or bills) to streamline budgeting.
-* Custom alerts for unusual spending patterns, allowing users to get notified when spending deviates from their typical habits.
 * Advanced financial analytics to offer deeper insights, projections, and financial trends.
 
 **Could-Have (Desirable)**
-
+* Automated tracking of recurring expenses (e.g., subscriptions or bills) to streamline budgeting.
+* Custom alerts for unusual spending patterns, allowing users to get notified when spending deviates from their typical habits.
 * Multi-user support to allow different users to collaborate on financial goals or budgeting (e.g., couples or families).
-* Voice-enabled input to allow users to quickly enter expenses on the go.
 * Multi-account support, allowing users to track personal and business finances separately within the same application.
 
 **Won’t-Have**
-
+* Voice-enabled input to allow users to quickly enter expenses on the go.
 * Cryptocurrency or investment tracking, as the focus remains solely on budgeting.
 * Social media integration or aesthetic customizations (e.g., themes or color options).
 
