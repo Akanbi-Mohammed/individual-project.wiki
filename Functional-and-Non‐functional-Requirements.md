@@ -7,7 +7,7 @@
 * Customizable budget categories for personalized financial tracking (e.g., groceries, utilities, entertainment).
 * Goal-setting functionality to enable users to track progress toward specific financial targets.
 * Spending visualisations, such as charts or graphs, for easy-to-understand budget analysis
-* Spending visualisations within a specified time frame and category for more detailed insights
+* Spending visualisations within a specified time frame and budget/spending category for more detailed insights
 
 
 **Should-Have (Important)**
