@@ -1,5 +1,5 @@
 ### **Front-End**
-
+*HTML, CSS, and JavaScript serve as the foundational building blocks for creating a responsive and user-friendly interface.
 * React.js was chosen due to its component-based architecture, allowing for the creation of reusable, modular, and interactive UI components. It ensures responsiveness across devices and simplifies maintenance.
 * Tailwind CSS was selected as a utility-first CSS framework to design a consistent and responsive interface with minimal effort. Its flexibility ensures compatibility with both mobile and desktop views.
 * Chart.js or D3.js will handle interactive and visually appealing data visualizations, essential for presenting financial trends and user budgets.
