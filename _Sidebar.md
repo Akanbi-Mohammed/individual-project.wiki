@@ -8,8 +8,8 @@
 * [User Survey](https://github.com/Akanbi-Mohammed/individual-project/blob/main/Dissertation/Budget%20Planner.pdf)
 * [User Stories](https://github.com/Akanbi-Mohammed/individual-project/wiki/User-Stories)
 * [Technologies Used](https://github.com/Akanbi-Mohammed/individual-project/wiki/Technologies-Used)
-* [Functional/Non-functional Requirements](https://github.com/Akanbi-Mohammed/individual-project/wiki/Functional-and-Non%E2%80%90functional-Requirements)
-* [Rationale behind technologies used](https://github.com/Akanbi-Mohammed/individual-project/wiki/Rationale-behind-chosen-technologies-and-languages)
+* [Functional/Non-Functional Requirements](https://github.com/Akanbi-Mohammed/individual-project/wiki/Functional-and-Non%E2%80%90functional-Requirements)
+* [Rationale Behind Technologies Used](https://github.com/Akanbi-Mohammed/individual-project/wiki/Rationale-behind-chosen-technologies-and-languages)
 
 ## Development
 * [Development Plan](https://github.com/Akanbi-Mohammed/individual-project/wiki/Development-Plan)
