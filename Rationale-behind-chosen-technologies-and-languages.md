@@ -8,10 +8,10 @@
 * Spring Boot was selected for its ability to handle complex business logic while providing RESTful APIs for front-end communication. Its seamless integration with Spring Security supports secure user authentication and role-based access.
 
 ### **Database**
-*Firebase Firestore offers a serverless, scalable solution for storing user and financial data. Its real-time syncing capabilities integrate smoothly with React.js, allowing dynamic updates without complex server-side configurations.
+* Firebase Firestore offers a serverless, scalable solution for storing user and financial data. Its real-time syncing capabilities integrate smoothly with React.js, allowing dynamic updates without complex server-side configurations.
 
 ### **Security**
-*Spring Security was chosen to implement secure authentication (OAuth 2.0/JWT) and manage authorization protocols effectively. Combined with HTTPS/SSL Certificates, it ensures the protection of sensitive data.
+* Spring Security was chosen to implement secure authentication (OAuth 2.0/JWT) and manage authorization protocols effectively. Combined with HTTPS/SSL Certificates, it ensures the protection of sensitive data.
 ### **Notifications & Alerts**
 * Firebase Cloud Messaging (FCM) or Twilio offers reliable and scalable services for sending notifications and alerts, enhancing user experience through reminders or alerts on spending limits.
 ### **Deployment**
