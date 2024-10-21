@@ -22,11 +22,9 @@
 
 * Firebase Cloud Messaging (FCM) or Twilio was chosen to handle notifications, such as reminding users of upcoming bills or alerting them when they approach budget limits.
 
-### **Scalability & Reliability**
+### **Deployment**
 
-* Docker was chosen for its containerization capabilities, ensuring smooth deployment across environments and seamless scaling as the application grows.
-* AWS or Google Cloud was selected for reliable cloud infrastructure, providing scalable hosting and high performance even with increasing traffic.
-* Nginx was selected as a reverse proxy and load balancer to manage traffic efficiently and maintain high availability.
+* For the Spring Boot back-end, AWS Elastic Beanstalk will handle deployment, scaling, and monitoring. The React.js front-end can be hosted directly on AWS S3, which is cost-effective, secure, and sufficient for serving static websites. Since this is a small-scale project, CloudFront is not necessary, reducing complexity and cost. AWS RDS will manage the PostgreSQL database, offering reliability, automated backups, and scalability, ensuring the project remains efficient and secure while minimizing overhead.
 
 ### **Version Control & Collaboration**
 
