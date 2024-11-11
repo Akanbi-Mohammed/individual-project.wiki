@@ -1,7 +1,8 @@
 ## 28/10/2024 15:00 pm Meeting with Dr Sofiat Olaosebikan
 
-**Progress in the week leading up to the meeting:** This week I focused on completing the wireframe for the project. I also worked on articulating the reasons behind my choice of technologies and programming languages, especially in terms of deployment strategies. 
+**Progress in the week leading up to the meeting:** . During the week leading up to this meeting, I made notable progress on the budget planner website by beginning the code implementation for essential pages, including the sign-in, login, home page, and contact us page. Additionally, I worked on drafting the introduction section of my dissertation
 
-**Issues discussed during the meeting:** I updated Dr. Sofiat on my progress from the previous week and mentioned that I hadn't yet created the software architecture diagram because the wireframes were time-consuming. She provided feedback on the wireframes I had created and instructed me to make the necessary adjustments. She also advised me to start working on the design phase of the project, which is the code implementation, and encouraged me to think about how I want to approach it. Additionally, she suggested that I aim to have my MVP completed in about a month's time.
+**Issues discussed during the meeting:** In our discussion, I updated Dr. Sofiat on the developments from the past week. She acknowledged the progress made, commended the work so far, and encouraged me to continue focusing on the code implementation of the must-have requirements for the project.
 
-**Objectives agreed for the coming week:** The main objectives for this coming week are to begin the code implementation (with the goal of completing the sign-in page), finalize the system architecture diagram, and start drafting the introduction section of the dissertation. This will involve organizing my findings and conducting additional research.
+**Objectives agreed for the coming week:** For the upcoming week, we agreed that I would concentrate on implementing the expenses page for the budget planner website. This feature is essential for tracking and managing financial data within the platform.
+
