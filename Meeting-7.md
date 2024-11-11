@@ -1,1 +1,7 @@
-bb
+## 4/11/2024 15:00 pm Meeting with Dr Sofiat Olaosebikan
+
+**Progress in the week leading up to the meeting:** This week I focused on completing the wireframe for the project. I also worked on articulating the reasons behind my choice of technologies and programming languages, especially in terms of deployment strategies. 
+
+**Issues discussed during the meeting:** I updated Dr. Sofiat on my progress from the previous week and mentioned that I hadn't yet created the software architecture diagram because the wireframes were time-consuming. She provided feedback on the wireframes I had created and instructed me to make the necessary adjustments. She also advised me to start working on the design phase of the project, which is the code implementation, and encouraged me to think about how I want to approach it. Additionally, she suggested that I aim to have my MVP completed in about a month's time.
+
+**Objectives agreed for the coming week:** The main objectives for this coming week are to begin the code implementation (with the goal of completing the sign-in page), finalize the system architecture diagram, and start drafting the introduction section of the dissertation. This will involve organizing my findings and conducting additional research.
