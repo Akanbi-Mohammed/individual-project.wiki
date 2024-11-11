@@ -20,3 +20,6 @@
 * [Meeting 3](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-3)
 * [Meeting 4](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-4)
 * [Meeting 5](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-5)
+* [Meeting 6](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-6)
+* [Meeting 7](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-7)
+* [Meeting 8](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-8)
