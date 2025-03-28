@@ -9,4 +9,4 @@ Dr Sofiat acknowledged the progress made and expressed her satisfaction with the
 **Objectives agreed for the coming week:**  
 * Continue working on fixing bugs in the application to stabilise core features.  
 * Start researching and planning appropriate evaluation techniques for the project.  
-* Fill out and submit the ethics checklist for the dissertation.
+* Fill out and send the ethics checklist to her for it to be signed for the dissertation.
