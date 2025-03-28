@@ -9,4 +9,5 @@ Dr Sofiat advised that I should begin drafting the evaluation section by analysi
 
 **Objectives agreed for the coming week:**  
 * Start drafting the evaluation section of the dissertation by analysing feedback from the survey.  
-* Send the completed ethics checklist to Dr Sofiat for signing.
+* Send the completed ethics checklist to Dr Sofiat for signing.  
+* Prepare a draft for Dr Sofiat to review in the next meeting.
