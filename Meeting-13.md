@@ -1,4 +1,4 @@
-## 13/01/2025 16:00 Meeting with Dr Sofiat Olaosebikan
+## 20/01/2025 16:00 Meeting with Dr Sofiat Olaosebikan
 
 **Progress in the week leading up to the meeting:**  
 During the week, I worked on my dissertation by completing the Design section and making a start on the Implementation section. In parallel, I also continued addressing bugs in the application, as a few core features were not functioning as expected. This allowed me to make noticeable progress on both the dissertation and the application.
