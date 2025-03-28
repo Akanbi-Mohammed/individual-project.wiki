@@ -13,3 +13,5 @@ Dr Sofiat advised me to think carefully about how I want to evaluate the product
 * Research best evaluation techniques and finalise a method for assessing the product.  
 * Continue working on resolving deployment issues and fully integrate the frontend with the backend.  
 * Continue addressing any remaining bugs to ensure full feature stability.
+* To start testing the frontend and backend
+
