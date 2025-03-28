@@ -29,7 +29,6 @@
 * [Meeting 10](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-10)
 * [Meeting 11](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-11)
 
----
 
 #### Semester 2
 * [Meeting 12](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-12)
