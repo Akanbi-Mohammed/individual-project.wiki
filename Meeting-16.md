@@ -1,9 +1,9 @@
 ## 10/02/2025 16:00 Meeting with Dr Sofiat Olaosebikan
 
 **Progress in the week leading up to the meeting:**  
-Apologies for the late update. This week, I have completed the implementation of all required features, so the only task remaining is deploying the website.  
-Currently, I am working on adding dummy data to make the analytics page more useful. I have also drafted evaluation questionnaires.  
-Lastly, I requested that the meeting be held online due to short notice.
+This week, I had completed the implementation of all required features, so the only task remaining was deploying the website.  
+I had also been working on adding dummy data to make the analytics page more useful, and I had drafted evaluation questionnaires in preparation for user testing.  
+
 
 **Issues discussed during the meeting:**  
 Dr Sofiat mentioned that I’ve made good progress deploying the frontend, but I need to continue working on deploying the backend and fully integrating both parts.  
