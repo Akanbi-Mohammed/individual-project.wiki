@@ -9,5 +9,6 @@ She also mentioned that I should start thinking about deploying the application,
 
 **Objectives agreed for the coming week:**  
 * Continue working on fixing bugs in the application to stabilise core features.  
+* Start working on deployment
 * Research and plan appropriate evaluation techniques for the project.  
 * Fill out and send the ethics checklist to Dr Sofiat for signing as part of the dissertation requirements.
