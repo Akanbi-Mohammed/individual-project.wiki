@@ -16,7 +16,7 @@
 
 ## Meetings
 
-### Semester 1
+#### Semester 1
 * [Meeting 1](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-1)
 * [Meeting 2](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-2)
 * [Meeting 3](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-3)
@@ -31,7 +31,7 @@
 
 ---
 
-### Semester 2
+#### Semester 2
 * [Meeting 12](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-12)
 * [Meeting 13](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-13)
 * [Meeting 14](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-14)
