@@ -15,6 +15,8 @@
 * [Development Plan](https://github.com/Akanbi-Mohammed/individual-project/wiki/Development-Plan)
 
 ## Meetings
+
+### Semester 1
 * [Meeting 1](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-1)
 * [Meeting 2](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-2)
 * [Meeting 3](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-3)
@@ -26,3 +28,16 @@
 * [Meeting 9](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-9)
 * [Meeting 10](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-10)
 * [Meeting 11](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-11)
+
+---
+
+### Semester 2
+* [Meeting 12](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-12)
+* [Meeting 13](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-13)
+* [Meeting 14](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-14)
+* [Meeting 15](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-15)
+* [Meeting 16](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-16)
+* [Meeting 17](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-17)
+* [Meeting 18](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-18)
+* [Meeting 19](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-19)
+* [Meeting 20](https://github.com/Akanbi-Mohammed/individual-project/wiki/Meeting-20)
